@@ -1,0 +1,8 @@
+name = "SpeedPOC"
+author = "John"
+version = "0.1.0"
+category = "Development"
+
+[script]
+main = "Main.as"
+dependencies = [ "VehicleState" ]
